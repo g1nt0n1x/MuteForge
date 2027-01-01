@@ -1,0 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+torchaudio==2.11.0
+audio-separator[gpu]==0.49.2
+faster-whisper==1.2.1
+rich
+ziglang==0.17.1
